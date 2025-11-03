@@ -1,0 +1,5 @@
+{
+  "name": "Indice Repertorio",
+  "description": "An application to manage a music repertoire, allowing users to store, edit, and view song lists. It enables loading song sheets (PDFs) from the user's device for display.",
+  "requestFramePermissions": []
+}
